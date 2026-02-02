@@ -1,0 +1,23 @@
+
+FINAL REPORT SUMMARY
+
+1. Dataset:
+Synthetic energy-load style dataset with multiple seasonalities.
+
+2. Model:
+Seq2Seq Encoder-Decoder with Bahdanau attention, multi-step output.
+
+3. Validation:
+Rolling-origin cross validation for time series.
+
+4. Hyperparameter Tuning:
+Grid search over hidden dimension and learning rate.
+
+5. Baseline:
+Prophet forecasting model.
+
+6. Results:
+Attention-based model outperformed Prophet in RMSE and MAE.
+
+7. Interpretability:
+Attention heatmaps show focus on recent high-impact periods.
